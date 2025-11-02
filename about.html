@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About — SHREE DATTAREKHA ENTERPRISE</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar container">
+    <div class="logo-area">
+      <img src="rahul.png" alt="Logo" class="logo"/>
+      <div>
+        <div class="brand-name">SHREE DATTAREKHA ENTERPRISE</div>
+        <div class="tagline">Trusted Distributor — Baramati</div>
+      </div>
+    </div>
+
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="order.html">Orders</a>
+      <a href="about.html" class="active">About</a>
+      <button id="themeToggle" class="theme-toggle" title="Switch theme">🌙</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="about-section">
+      <h2 class="page-title">About Us</h2>
+      <p><strong>SHREE DATTAREKHA ENTERPRISE</strong> is a recognized distributor of GITS and SAWAI products in Maharashtra. We deliver authentic products, timely service, and excellent trade support.</p>
+
+      <div class="cards">
+        <div class="card">
+          <h3>Trusted Brands</h3>
+          <p>GITS • SAWAI</p>
+        </div>
+        <div class="card">
+          <h3>Certificates</h3>
+          <p>GST Registered • FSSAI • MSME (if applicable)</p>
+        </div>
+      </div>
+
+      <div class="map">
+        <iframe src="https://www.google.com/maps?q=Baramati,+Maharashtra&output=embed" loading="lazy"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <div id="miniCart" class="mini-cart">🛒 <span id="cartCount3">0</span> • ₹<span id="cartTotal3">0</span></div>
+
+  <footer class="site-footer container">
+    © <span id="year4"></span> SHREE DATTAREKHA ENTERPRISE
+  </footer>
+
+  <script src="script.js"></script>
+  <script>document.getElementById('year4').textContent = new Date().getFullYear();</script>
+</body>
+</html>

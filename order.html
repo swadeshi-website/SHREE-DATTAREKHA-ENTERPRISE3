@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Order Book — SHREE DATTAREKHA ENTERPRISE</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar container">
+    <div class="logo-area">
+      <img src="rahul.png" alt="Logo" class="logo"/>
+      <div>
+        <div class="brand-name">SHREE DATTAREKHA ENTERPRISE</div>
+      </div>
+    </div>
+
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="order.html" class="active">Orders</a>
+      <a href="about.html">About</a>
+      <button id="themeToggle" class="theme-toggle" title="Switch theme">🌙</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="order-section">
+      <h2 class="page-title">Order Book</h2>
+
+      <div id="cartContainer" class="cart-wrap"></div>
+
+      <div class="order-form">
+        <h3>Buyer & Delivery Details</h3>
+        <input id="shopName" class="field" placeholder="Shop Name (required)"/>
+        <input id="buyerName" class="field" placeholder="Contact Person Name"/>
+        <input id="buyerPhone" class="field" placeholder="Mobile Number (required)"/>
+        <input id="gstNumber" class="field" placeholder="GST Number (optional)"/>
+        <input id="orderDate" class="field" type="date"/>
+        <input id="orderTime" class="field" type="time"/>
+        <textarea id="deliveryAddress" class="field" placeholder="Delivery Address"></textarea>
+        <textarea id="buyerNote" class="field" rows="3" placeholder="Any instruction (optional)"></textarea>
+
+        <div class="form-actions">
+          <button id="clearCart" class="btn-outline">Clear Cart</button>
+          <button id="previewOrder" class="btn">Preview WhatsApp Message</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- WhatsApp preview modal -->
+  <div id="waPreview" class="modal">
+    <div class="modal-box">
+      <span id="closePreview" class="close">&times;</span>
+      <h3>WhatsApp Message Preview</h3>
+      <pre id="waText" class="preview-box"></pre>
+      <div style="text-align:right;margin-top:12px;">
+        <button id="sendWhatsApp" class="btn">Send Now 📲</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="miniCart" class="mini-cart">🛒 <span id="cartCount2">0</span> • ₹<span id="cartTotal2">0</span></div>
+
+  <footer class="site-footer container">
+    © <span id="year3"></span> SHREE DATTAREKHA ENTERPRISE
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    document.getElementById('year3').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SHREE DATTAREKHA ENTERPRISE</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar container">
+    <div class="logo-area">
+      <img src="rahul.png" alt="Logo" class="logo"/>
+      <div>
+        <div class="brand-name">SHREE DATTAREKHA ENTERPRISE</div>
+        <div class="tagline">Driven by Trust • Delivered with Care</div>
+      </div>
+    </div>
+
+    <nav class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="products.html">Products</a>
+      <a href="order.html">Orders</a>
+      <a href="about.html">About</a>
+      <button id="themeToggle" class="theme-toggle" title="Switch theme">🌙</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Welcome to <span class="accent">SHREE DATTAREKHA ENTERPRISE</span></h1>
+      <p class="lead">Reliable distributor of GITS &amp; SAWAI products — quick supply and trusted service across Maharashtra.</p>
+      <div class="cta-row">
+        <a class="btn" href="products.html">View Products</a>
+        <a class="btn-outline" href="order.html">Order Book</a>
+      </div>
+    </section>
+
+    <section class="highlights">
+      <div class="card">
+        <h3>Genuine Products</h3>
+        <p>Only authentic, certified brands — GITS &amp; SAWAI.</p>
+      </div>
+      <div class="card">
+        <h3>Reliable Delivery</h3>
+        <p>Timely supply &amp; transparent billing for retailers and wholesalers.</p>
+      </div>
+      <div class="card">
+        <h3>Customer Support</h3>
+        <p>Call: <strong>9503984711</strong> • Email: <strong>shreedattarekha@gmail.com</strong></p>
+      </div>
+    </section>
+  </main>
+
+  <div id="miniCart" class="mini-cart">🛒 <span id="cartCount">0</span> • ₹<span id="cartTotal">0</span></div>
+
+  <footer class="site-footer">
+    © <span id="year"></span> SHREE DATTAREKHA ENTERPRISE — Baramati, Maharashtra
+  </footer>
+
+  <script src="script.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

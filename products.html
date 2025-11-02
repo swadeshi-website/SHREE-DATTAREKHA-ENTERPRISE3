@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Products — SHREE DATTAREKHA ENTERPRISE</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar container">
+    <div class="logo-area">
+      <img src="rahul.png" alt="Logo" class="logo"/>
+      <div>
+        <div class="brand-name">SHREE DATTAREKHA ENTERPRISE</div>
+      </div>
+    </div>
+
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="products.html" class="active">Products</a>
+      <a href="order.html">Orders</a>
+      <a href="about.html">About</a>
+      <button id="themeToggle" class="theme-toggle" title="Switch theme">🌙</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="products-section">
+      <h2 class="page-title">All Products</h2>
+
+      <div class="toolbar">
+        <input id="searchInput" class="field" type="text" placeholder="Search products (name or code)..." />
+        <select id="sortSelect" class="field">
+          <option value="">Sort By</option>
+          <option value="az">Name A → Z</option>
+          <option value="za">Name Z → A</option>
+          <option value="low">Price Low → High</option>
+          <option value="high">Price High → Low</option>
+        </select>
+      </div>
+
+      <div id="productsContainer" class="product-grid"></div>
+    </section>
+  </main>
+
+  <div id="miniCart" class="mini-cart">🛒 <span id="cartCount">0</span> • ₹<span id="cartTotal">0</span></div>
+
+  <footer class="site-footer container">
+    © <span id="year2"></span> SHREE DATTAREKHA ENTERPRISE
+  </footer>
+
+  <script src="script.js"></script>
+  <script>document.getElementById('year2').textContent = new Date().getFullYear();</script>
+</body>
+</html>
